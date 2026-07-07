@@ -24,8 +24,9 @@ description: Use as the single entry point of the SEO.md system, the command to 
 3. **Backlog health**: count `todo` entries. Under 20: invoke the **seo-plan** skill,
    then STOP for this run (refreshing the backlog IS the action; one action per run).
 4. **Inventory the published mix**: count published pieces by `type` (backlog `done`
-   entries plus anything obvious in the content locations). Compute each type's actual
-   share.
+   entries plus anything obvious in the content locations). `glossary` counts in the
+   programmatic bucket: the mix has three buckets (articles / tools / programmatic).
+   Compute each bucket's actual share.
 5. **Pick the type**: the type furthest BELOW its target share in SEO.md § Content Mix
    & Cadence that has at least one `todo` topic available. Tie-break: lower `priority`
    number first, then higher opportunity (strong intent, high volume, low difficulty).
