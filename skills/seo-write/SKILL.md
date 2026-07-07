@@ -68,7 +68,7 @@ promise: curiosity, not bait.
 sed '1{/^---$/!b};1,/^---$/d' <file> | wc -w
 
 # banned patterns (em dash default + the list in SEO.md § Positioning & Voice)
-grep -n $'—' <file>
+grep -n "$(printf '\xe2\x80\x94')" <file>
 
 # links present
 grep -c '](/'        <file>   # internal: >= 1
