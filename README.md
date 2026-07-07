@@ -32,6 +32,16 @@ Then, in Claude Code inside your project:
 Run `seo-run` whenever you want a new piece. Or [put it on a schedule](#put-it-on-autopilot)
 and stop thinking about it.
 
+**Prefer plugins?** The repo is also a valid Claude Code plugin (skills become
+namespaced, e.g. `/seo-md:seo-init`):
+
+```
+/plugin marketplace add OWNER/seo-md    # <- replace OWNER
+/plugin install seo-md@seo-md
+```
+
+Or test it without installing: `claude --plugin-dir /path/to/seo-md`.
+
 ## How it works
 
 ```mermaid

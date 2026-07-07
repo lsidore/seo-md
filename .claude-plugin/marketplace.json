@@ -1,0 +1,14 @@
+{
+  "name": "seo-md",
+  "description": "Single-plugin marketplace for the SEO.md skill pack.",
+  "owner": {
+    "name": "SEO.md contributors"
+  },
+  "plugins": [
+    {
+      "name": "seo-md",
+      "source": "./",
+      "description": "Drop-in SEO system driven by one SEO.md file at your project root: keyword planning, long-form articles, free tools, programmatic pages, and a dispatcher you can schedule."
+    }
+  ]
+}
