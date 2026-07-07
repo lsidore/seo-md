@@ -2,6 +2,7 @@
   "//": "Copy this file to .mcp.json at your project root to give seo-plan real keyword data.",
   "//2": "Credentials are read from your shell environment (export DATAFORSEO_USERNAME=... DATAFORSEO_PASSWORD=...), so nothing sensitive is committed.",
   "//3": "ENABLED_MODULES keeps the tool surface small: these three modules cover everything seo-plan uses.",
+  "//4": "No DataForSEO account yet? https://app.dataforseo.com/?aff=225554 (affiliate link that supports the project).",
   "mcpServers": {
     "dataforseo": {
       "command": "npx",

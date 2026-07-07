@@ -97,7 +97,9 @@
 ## Data Sources
 
 <!-- What keyword data can the skills use? Keep what applies, delete the rest.
-     Setup instructions: "Hook up real keyword data" in the seo-md README. -->
+     Setup instructions: "Hook up real keyword data" in the seo-md README.
+     No DataForSEO account yet? https://app.dataforseo.com/?aff=225554
+     (affiliate link that supports the project). -->
 
 - DataForSEO MCP: <yes | no>
 - Google Search Console: <yes + property | no>

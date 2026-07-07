@@ -35,6 +35,11 @@ Then, inside your project, tell your agent:
 (No need to copy anything else: `seo-init` fetches `SEO.template.md` from this repo
 on its own when it is not present locally.)
 
+Optional but recommended before your first `seo-run`: plug in real keyword data. A
+[DataForSEO account](https://app.dataforseo.com/?aff=225554) (affiliate link, supports
+the project) takes two minutes; full setup in
+[Hook up real keyword data](#hook-up-real-keyword-data-recommended).
+
 Run `seo-run` whenever you want a new piece. Or [put it on a schedule](#put-it-on-autopilot)
 and stop thinking about it.
 
@@ -163,8 +168,10 @@ the reason before you change it:
 backlog decisions dramatically better. Two options:
 
 **DataForSEO** (pay-as-you-go API; keyword lookups are cheap, a small budget covers
-weekly planning). Create an account at [dataforseo.com](https://dataforseo.com), grab
-your API login and password, then register the official MCP server:
+weekly planning). Create an account at
+[dataforseo.com](https://app.dataforseo.com/?aff=225554) (affiliate link, it supports
+this project at no extra cost to you), grab your API login and password, then register
+the official MCP server:
 
 ```bash
 claude mcp add dataforseo \
