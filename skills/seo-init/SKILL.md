@@ -63,6 +63,9 @@ Write `SEO.md` at the project root with exactly these 11 sections, in this order
 Rules:
 - No `<angle bracket>` prompts may remain. Every line is a real fact or a real default.
 - Component inventory entries include a copy-pastable usage snippet each.
+- If `SEO.template.md` is not present in the project (common when the skills were
+  installed via the skills CLI), fetch the reference copy from
+  `https://raw.githubusercontent.com/lsidore/seo-md/main/SEO.template.md`.
 - Keep the battle-tested Editorial Rules defaults from `SEO.template.md` (word floor
   1100 with the "Crawled - currently not indexed" rationale, sourced stats only,
   linking minimums, one keyword forever, hook discipline, staggered batch dates,

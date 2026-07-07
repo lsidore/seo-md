@@ -5,42 +5,60 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-black.svg)](#maintenance)
 
-SEO.md is a drop-in pack of [Claude Code](https://claude.com/claude-code) skills that
-turns your SaaS repo into a self-feeding SEO system: keyword research, long-form
+SEO.md is a drop-in pack of agent skills (Claude Code, Cursor, Codex, any agent that
+reads `SKILL.md` files) that turns your SaaS repo into a self-feeding SEO system: keyword research, long-form
 articles, free tools, programmatic pages, all on-brand, all driven by one file at the
 root of your repo. No dependencies, no build step, no runtime code. Just markdown.
 
 It was not designed on a whiteboard: it is the generalized version of a pipeline that
 researches, writes, and publishes daily on a live SaaS (see [credits](#extracted-from-a-live-saas)).
 
-## The 30-second version
+## The 2-second install
+
+From your project root:
 
 ```bash
-# 1. Get the skills into your project
-git clone https://github.com/lsidore/seo-md /tmp/seo-md
-cp -r /tmp/seo-md/skills/* your-project/.claude/skills/
-cp /tmp/seo-md/SEO.template.md your-project/
+npx skills add lsidore/seo-md
 ```
 
-Then, in Claude Code inside your project:
+Done. The [skills CLI](https://github.com/vercel-labs/skills) detects your agent
+(Claude Code, Cursor, Codex, and 70+ others) and puts all six skills where it expects
+them. Non-interactive version: `npx skills add lsidore/seo-md --all -y`.
+
+Then, inside your project, tell your agent:
 
 ```
 > use the seo-init skill      # scans your repo, interviews you, writes SEO.md
 > use the seo-run skill       # decides and ships the next best SEO action
 ```
 
+(No need to copy anything else: `seo-init` fetches `SEO.template.md` from this repo
+on its own when it is not present locally.)
+
 Run `seo-run` whenever you want a new piece. Or [put it on a schedule](#put-it-on-autopilot)
 and stop thinking about it.
 
-**Prefer plugins?** The repo is also a valid Claude Code plugin (skills become
-namespaced, e.g. `/seo-md:seo-init`):
+<details>
+<summary><strong>Other install paths</strong></summary>
+
+**Manual copy:**
+
+```bash
+git clone https://github.com/lsidore/seo-md /tmp/seo-md
+cp -r /tmp/seo-md/skills/* your-project/.claude/skills/
+cp /tmp/seo-md/SEO.template.md your-project/
+```
+
+**Claude Code plugin** (skills become namespaced, e.g. `/seo-md:seo-init`):
 
 ```
 /plugin marketplace add lsidore/seo-md
 /plugin install seo-md@seo-md
 ```
 
-Or test it without installing: `claude --plugin-dir /path/to/seo-md`.
+**Try without installing:** `claude --plugin-dir /path/to/seo-md`
+
+</details>
 
 ## How it works
 
@@ -133,7 +151,8 @@ the reason before you change it:
 
 ## Requirements
 
-- [Claude Code](https://claude.com/claude-code) (the skills are plain SKILL.md files).
+- An agent that supports skills: [Claude Code](https://claude.com/claude-code),
+  Cursor, Codex, and any other agent that reads plain SKILL.md files.
 - Optional but better keyword data: DataForSEO or Google Search Console (see below).
   With neither, `seo-plan` degrades to SERP heuristics and flags its volume numbers
   as estimates.

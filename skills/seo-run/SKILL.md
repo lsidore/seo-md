@@ -33,8 +33,9 @@ description: Use as the single entry point of the SEO.md system, the command to 
    Worked example: targets 70/15/15, published 12 articles + 1 tool + 0 programmatic
    (shares 92%/8%/0%): programmatic is furthest below target; if no programmatic topic
    is `todo`, fall back to tool; if none either, article.
-6. **Invoke the matching skill** via the Skill tool: `seo-write` (article),
-   `seo-tool` (tool), `seo-programmatic` (programmatic or glossary). Exactly one.
+6. **Invoke the matching skill** via the Skill tool (or your agent's skill
+   mechanism): `seo-write` (article), `seo-tool` (tool), `seo-programmatic`
+   (programmatic or glossary). Exactly one.
 7. **Log the decision**: append one line to `.seo/log.md`:
    `2026-07-07 | article | reduce-return-rate-shopify | articles 62% vs 70% target, top priority todo`
 
