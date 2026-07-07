@@ -49,7 +49,9 @@ findings as defaults to confirm rather than open questions. Question bank:
 8. **Publish mode**: `pr` (default, recommended), `commit` (full autopilot), or
    `files-only`.
 9. **Data Sources**: DataForSEO MCP? Search Console? Neither is fine; say the skills
-   will degrade to WebSearch heuristics with flagged estimates.
+   will degrade to WebSearch heuristics with flagged estimates. If the user wants to
+   wire one up, point them to "Hook up real keyword data" in the seo-md README
+   (one `claude mcp add` command, or the copy-paste `examples/mcp.json`).
 
 ## Step 3: Write SEO.md
 

@@ -1,7 +1,7 @@
 {
   "name": "seo-md",
   "description": "Drop-in SEO system driven by one SEO.md file at your project root: keyword planning, long-form articles, free tools, programmatic pages, and a dispatcher you can schedule.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "SEO.md contributors"
   },

@@ -134,9 +134,37 @@ the reason before you change it:
 ## Requirements
 
 - [Claude Code](https://claude.com/claude-code) (the skills are plain SKILL.md files).
-- Optional but better keyword data: a DataForSEO MCP server, or Google Search Console
-  access. With neither, `seo-plan` degrades to SERP heuristics and flags its volume
-  numbers as estimates.
+- Optional but better keyword data: DataForSEO or Google Search Console (see below).
+  With neither, `seo-plan` degrades to SERP heuristics and flags its volume numbers
+  as estimates.
+
+### Hook up real keyword data (recommended)
+
+`seo-plan` works without any API, but verified volumes and difficulty scores make the
+backlog decisions dramatically better. Two options:
+
+**DataForSEO** (pay-as-you-go API; keyword lookups are cheap, a small budget covers
+weekly planning). Create an account at [dataforseo.com](https://dataforseo.com), grab
+your API login and password, then register the official MCP server:
+
+```bash
+claude mcp add dataforseo \
+  --env DATAFORSEO_USERNAME=your_api_login \
+  --env DATAFORSEO_PASSWORD=your_api_password \
+  -- npx -y dataforseo-mcp-server@latest
+```
+
+Prefer a project-scoped config? Copy [examples/mcp.json](examples/mcp.json) to
+`.mcp.json` at your project root; it reads the credentials from your environment so
+nothing sensitive lands in git.
+
+**Google Search Console**: once your site is verified in GSC, any Search Console MCP
+server gives `seo-plan` your real queries and impressions (great for spotting demand
+you almost rank for).
+
+Either way, finish by declaring what you set up in `SEO.md § Data Sources` (the
+`seo-init` interview asks about this, and `seo-plan` checks it before choosing its
+data tier).
 
 ## FAQ
 
