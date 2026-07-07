@@ -217,8 +217,9 @@ ICP section and a real banned-words list is the highest-leverage SEO work you wi
 
 This pack is the generalized version of the content pipeline running in production at
 [acquisition-saas.com](https://www.acquisition-saas.com), where the un-generalized
-original researches, writes, gates, and publishes on schedule. The defaults above are
-what that system learned.
+original researches, writes, gates, and publishes on schedule. Before any of it was
+automated, every step was done by hand for months; the defaults above are the scar
+tissue from that period, not whiteboard theory.
 
 ## Maintenance
 
