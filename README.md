@@ -17,7 +17,7 @@ researches, writes, and publishes daily on a live SaaS (see [credits](#extracted
 
 ```bash
 # 1. Get the skills into your project
-git clone https://github.com/OWNER/seo-md /tmp/seo-md   # <- replace OWNER
+git clone https://github.com/lsidore/seo-md /tmp/seo-md
 cp -r /tmp/seo-md/skills/* your-project/.claude/skills/
 cp /tmp/seo-md/SEO.template.md your-project/
 ```
@@ -36,7 +36,7 @@ and stop thinking about it.
 namespaced, e.g. `/seo-md:seo-init`):
 
 ```
-/plugin marketplace add OWNER/seo-md    # <- replace OWNER
+/plugin marketplace add lsidore/seo-md
 /plugin install seo-md@seo-md
 ```
 
