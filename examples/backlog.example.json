@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "reduce-return-rate-shopify",
+    "type": "article",
+    "primaryKeyword": "reduce return rate",
+    "title": "Reduce your return rate: 9 fixes ranked by margin impact",
+    "angle": "Most advice says 'better product photos'. Rank the 9 real levers by measured margin impact for a 100-5000 orders/month brand, with the 3 that backfire.",
+    "cluster": "returns-reduction",
+    "internalLinks": ["return-rate-benchmarks", "exchange-vs-refund"],
+    "priority": 1,
+    "volume": 720,
+    "intent": "commercial",
+    "difficulty": 14,
+    "status": "todo",
+    "publishedAt": null
+  },
+  {
+    "slug": "refund-cost-calculator",
+    "type": "tool",
+    "primaryKeyword": "refund cost calculator",
+    "title": "Refund cost calculator: what each return really costs you",
+    "angle": "Inputs: AOV, return rate, shipping cost, restock labor. Output: yearly refund leak in dollars, benchmarked against their vertical. Email gate on the detailed breakdown.",
+    "cluster": "returns-reduction",
+    "internalLinks": ["reduce-return-rate-shopify"],
+    "priority": 2,
+    "volume": null,
+    "intent": "transactional",
+    "difficulty": null,
+    "status": "todo",
+    "publishedAt": null
+  },
+  {
+    "slug": "returns-software-comparisons",
+    "type": "programmatic",
+    "primaryKeyword": "loop returns alternatives",
+    "title": "Comparison cluster: Refundly vs each returns platform",
+    "angle": "One comparison page per competitor (Loop, ReturnGO, AfterShip Returns), built from a shared feature/pricing dataset. Honest: name the cases where the competitor wins.",
+    "cluster": "comparisons",
+    "internalLinks": ["reduce-return-rate-shopify"],
+    "priority": 3,
+    "volume": 320,
+    "intent": "commercial",
+    "difficulty": 22,
+    "status": "todo",
+    "publishedAt": null
+  },
+  {
+    "slug": "glossary-returns-terms",
+    "type": "glossary",
+    "primaryKeyword": "what is an rma",
+    "title": "Returns glossary: RMA, restocking fee, reverse logistics",
+    "angle": "Only terms with verified definition-intent volume. Each entry: plain-English definition, why a small brand should care, one concrete example.",
+    "cluster": "glossary",
+    "internalLinks": ["returns-software-comparisons"],
+    "priority": 4,
+    "volume": null,
+    "intent": "informational",
+    "difficulty": null,
+    "status": "done",
+    "publishedAt": "2026-06-28"
+  }
+]
