@@ -1,0 +1,46 @@
+# SEO.md autopilot: runs the seo-run skill on a schedule.
+#
+# Setup:
+#   1. Copy this file to .github/workflows/seo.yml
+#   2. Add ANTHROPIC_API_KEY to your repository secrets
+#   3. Make sure skills/ from the seo-md pack are in .claude/skills/ and SEO.md exists
+#
+# Cost warning: every run spends real API tokens (keyword research + long-form
+# writing). Start with a light schedule, keep publish mode "pr" in SEO.md so a human
+# merges every piece, and watch quality for two weeks before scaling up.
+
+name: SEO autopilot
+
+on:
+  schedule:
+    - cron: "0 6 * * 1-5" # weekday mornings (UTC); thin this out to start
+  workflow_dispatch: {} # manual trigger for testing
+
+permissions:
+  contents: write # commit content (publish mode "commit") or push branches
+  pull-requests: write # open PRs (publish mode "pr", recommended)
+
+jobs:
+  seo-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Run the seo-run skill
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_TOKEN: ${{ github.token }} # lets the skill open PRs via gh
+        run: |
+          claude -p "Use the seo-run skill." \
+            --permission-mode acceptEdits \
+            --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Skill"
